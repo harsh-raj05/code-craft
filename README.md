@@ -30,9 +30,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/harsh-raj05/code-craft/tree/master/0001-two-sum) |
 | [0283-move-zeroes](https://github.com/harsh-raj05/code-craft/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/harsh-raj05/code-craft/tree/master/0392-is-subsequence) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/harsh-raj05/code-craft/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
