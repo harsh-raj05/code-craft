@@ -11,7 +11,7 @@ class Solution {
                 if (sum==0){
                     res.add(Arrays.asList(nums[i],nums[lt],nums[rt]));
                     while (lt<rt && nums[lt]==nums[lt+1]) lt++;
-                    while (lt<rt && nums[rt]==nums[rt - 1]) rt--;
+                    while (lt<rt && nums[rt]==nums[rt-1]) rt--;
                     lt++;
                     rt--;
                 }
