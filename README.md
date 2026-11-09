@@ -15,12 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsh-raj05/code-craft/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/harsh-raj05/code-craft/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/harsh-raj05/code-craft/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/harsh-raj05/code-craft/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/harsh-raj05/code-craft/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/harsh-raj05/code-craft/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/harsh-raj05/code-craft/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/harsh-raj05/code-craft/tree/master/0844-backspace-string-compare) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/harsh-raj05/code-craft/tree/master/1768-merge-strings-alternately) |
 ## Math
@@ -82,4 +84,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harsh-raj05/code-craft/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/harsh-raj05/code-craft/tree/master/0844-backspace-string-compare) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/harsh-raj05/code-craft/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
