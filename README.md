@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harsh-raj05/code-craft/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0392-is-subsequence](https://github.com/harsh-raj05/code-craft/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/harsh-raj05/code-craft/tree/master/0844-backspace-string-compare) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harsh-raj05/code-craft/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harsh-raj05/code-craft/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0904-fruit-into-baskets](https://github.com/harsh-raj05/code-craft/tree/master/0904-fruit-into-baskets) |
 ## Binary Search
 |  |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harsh-raj05/code-craft/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/harsh-raj05/code-craft/tree/master/0209-minimum-size-subarray-sum) |
 | [0904-fruit-into-baskets](https://github.com/harsh-raj05/code-craft/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
