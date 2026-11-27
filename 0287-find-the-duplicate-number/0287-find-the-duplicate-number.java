@@ -1,18 +1,22 @@
 class Solution {
     public int findDuplicate(int[] nums) {
         
-        HashMap<Integer, Integer> map= new HashMap<>();
+        int slow= 0, fast= 0;
 
-        for (int i= 0; i< nums.length; i++){
-            map.put (nums[i], map.getOrDefault(nums[i],0)+ 1);
-        }
+        while ( true){
+            slow= nums[slow];
+            fast= nums[fast];
+            fast= nums[fast];
 
-        for (Map.Entry<Integer, Integer> entry: map.entrySet()){
-            if ( entry.getValue()> 1){
-                return entry.getKey();
+            if (slow== fast){
+                slow= 0;
+
+                while (slow!= fast){
+                    slow= nums[slow];
+                    fast= nums[fast];
+                }
+                return slow;
             }
         }
-
-        return -1;
     }
 }
