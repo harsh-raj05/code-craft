@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/harsh-raj05/code-craft/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/harsh-raj05/code-craft/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsh-raj05/code-craft/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/harsh-raj05/code-craft/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/harsh-raj05/code-craft/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/harsh-raj05/code-craft/tree/master/0392-is-subsequence) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/harsh-raj05/code-craft/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/harsh-raj05/code-craft/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/harsh-raj05/code-craft/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/harsh-raj05/code-craft/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/harsh-raj05/code-craft/tree/master/0904-fruit-into-baskets) |
 ## Binary Search
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/harsh-raj05/code-craft/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/harsh-raj05/code-craft/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/harsh-raj05/code-craft/tree/master/0287-find-the-duplicate-number) |
 ## Recursion
 |  |
