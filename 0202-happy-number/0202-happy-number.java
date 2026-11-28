@@ -7,7 +7,7 @@ class Solution {
             slow= fun(slow);
             fast= fun(fast);
             fast= fun(fast);
-            if (slow== fast && slow!= 1){
+            if (slow== fast && fast!= 1){
                 return false;
             }
         }
