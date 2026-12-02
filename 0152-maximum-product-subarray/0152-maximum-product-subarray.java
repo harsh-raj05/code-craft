@@ -12,7 +12,7 @@ class Solution {
 
             maxend= Math.max(v1, Math.max(v2, v3));
             minend= Math.min(v1, Math.min(v2, v3));
-            ans= Math.max(ans, Math.max(maxend, minend));
+            ans= Math.max(ans, maxend);
         }
 
         return ans;
