@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/harsh-raj05/code-craft/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/harsh-raj05/code-craft/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/harsh-raj05/code-craft/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/harsh-raj05/code-craft/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/harsh-raj05/code-craft/tree/master/0509-fibonacci-number) |
 ## Design
