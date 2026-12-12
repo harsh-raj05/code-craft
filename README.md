@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/harsh-raj05/code-craft/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/harsh-raj05/code-craft/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsh-raj05/code-craft/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/harsh-raj05/code-craft/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/harsh-raj05/code-craft/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/harsh-raj05/code-craft/tree/master/0287-find-the-duplicate-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/harsh-raj05/code-craft/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/harsh-raj05/code-craft/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/harsh-raj05/code-craft/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harsh-raj05/code-craft/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/harsh-raj05/code-craft/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harsh-raj05/code-craft/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/harsh-raj05/code-craft/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/harsh-raj05/code-craft/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/harsh-raj05/code-craft/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/harsh-raj05/code-craft/tree/master/0287-find-the-duplicate-number) |
