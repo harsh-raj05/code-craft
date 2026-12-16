@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/harsh-raj05/code-craft/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/harsh-raj05/code-craft/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/harsh-raj05/code-craft/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
