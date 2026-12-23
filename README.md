@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/harsh-raj05/code-craft/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/harsh-raj05/code-craft/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/harsh-raj05/code-craft/tree/master/0643-maximum-average-subarray-i) |
+| [0724-find-pivot-index](https://github.com/harsh-raj05/code-craft/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/harsh-raj05/code-craft/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/harsh-raj05/code-craft/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/harsh-raj05/code-craft/tree/master/0977-squares-of-a-sorted-array) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/harsh-raj05/code-craft/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/harsh-raj05/code-craft/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/harsh-raj05/code-craft/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/harsh-raj05/code-craft/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/harsh-raj05/code-craft/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/harsh-raj05/code-craft/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/harsh-raj05/code-craft/tree/master/1732-find-the-highest-altitude) |
