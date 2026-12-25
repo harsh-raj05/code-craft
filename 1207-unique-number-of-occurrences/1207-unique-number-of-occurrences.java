@@ -7,9 +7,9 @@ class Solution {
             map.put(n, map.getOrDefault(n, 0)+ 1);
         }
 
-        HashSet<Integer> seen= new HashSet<>();
+        HashSet<Integer> set= new HashSet<>();
         for (Integer val: map.values()){
-            if (!seen.add(val)){
+            if (!set.add(val)){
                 return false;
             }
         }
