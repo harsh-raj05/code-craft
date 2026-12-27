@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/harsh-raj05/code-craft/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/harsh-raj05/code-craft/tree/master/1768-merge-strings-alternately) |
+| [3894-traffic-signal-color](https://github.com/harsh-raj05/code-craft/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/harsh-raj05/code-craft/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/harsh-raj05/code-craft/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harsh-raj05/code-craft/tree/master/1071-greatest-common-divisor-of-strings) |
+| [3894-traffic-signal-color](https://github.com/harsh-raj05/code-craft/tree/master/3894-traffic-signal-color) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/harsh-raj05/code-craft/tree/master/0844-backspace-string-compare) |
+| [3894-traffic-signal-color](https://github.com/harsh-raj05/code-craft/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
