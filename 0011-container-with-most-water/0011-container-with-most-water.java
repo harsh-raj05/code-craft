@@ -3,20 +3,20 @@ class Solution {
         
         int i= 0;
         int j= height.length- 1;
-        int ans= 0;
+        int maxWater= 0;
 
         while ( i< j){
             int minHt= Math.min(height[i], height[j]);
-            int width= j- i;
-            ans= Math.max(minHt* width, ans);
+            int width= j - i;
+            maxWater= Math.max(maxWater, minHt* width);
 
-            if (height[i]< height[j]){
-                i++;
+            if (height[i] < height[j]){
+                i++ ;
             } else{
-                j--;
+                j-- ;
             }
         }
 
-        return ans;
+        return maxWater;
     }
 }
